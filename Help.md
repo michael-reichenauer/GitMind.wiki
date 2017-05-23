@@ -15,6 +15,7 @@ If you do use GitMind, when committing, GitMind will automatically store the bra
 ## Links
 GitMind can be configured to parse commit messages and tags to automatically extracts links to e.g. issues and releases. Configure links by adding a ".gitmind" file in the root of the working folder with link patterns. E.g. a .gitmind file might look like:
 `
+
 issue: https://github.com/michael-reichenauer/GitMind/issues/{0} #(\d+)
 tag: https://github.com/michael-reichenauer/GitMind/releases/tag/{0} (v\d+\.\d+\.\d+\.\d+)
 tag: https://github.com/michael-reichenauer/GitMind/releases/latest (^latest$) 
